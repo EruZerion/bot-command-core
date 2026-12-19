@@ -1,0 +1,14 @@
+[package]
+name = "bot-command-core"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Framework-agnostic Rust core for parsing, routing, and dispatching chat-bot commands."
+license = "MIT"
+authors = ["EruZerion"]
+readme = "README.md"
+keywords = ["chatbot", "commands", "parser", "discord", "telegram"]
+categories = ["command-line-interface"]
+
+# Intentionally empty: this crate is std-only, dependency-free and works offline.
+[dependencies]
