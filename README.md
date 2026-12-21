@@ -14,6 +14,12 @@ what to do with the result.
 
 ---
 
+## 📸 Preview
+
+![Preview bot-command-core](docs/preview-bot-command-core.png)
+
+Contoh keluaran (dari dokumentasi repo).
+
 ## Why framework-agnostic?
 
 Chat platforms all disagree on the details: Discord uses gateway events with
